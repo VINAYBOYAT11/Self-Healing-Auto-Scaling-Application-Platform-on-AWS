@@ -1,0 +1,74 @@
+I want to build a large-scale DevOps portfolio project on AWS that simulates a real production environment. The goal is to demonstrate hands-on DevOps skills including CI/CD, infrastructure automation, containerization, monitoring, and self-healing infrastructure.
+
+Project Objective:
+Build a production-grade cloud platform that automatically builds, deploys, scales, monitors, and recovers applications.
+
+Architecture Requirements:
+
+1. Infrastructure
+
+- Create a custom VPC with public and private subnets across multiple availability zones.
+- Configure Internet Gateway, NAT Gateway, route tables, and security groups.
+- Deploy an Application Load Balancer for traffic distribution.
+
+2. Compute Layer
+
+- Use containerized applications (Docker).
+- Store Docker images in AWS ECR.
+- Deploy the application using ECS (or EC2 Auto Scaling group if simpler).
+- Configure health checks and load balancing.
+
+3. CI/CD Pipeline
+
+- Use GitHub as the source repository.
+- Use GitHub Actions to create a CI/CD pipeline.
+- Pipeline should:
+  - Build Docker image
+  - Run basic checks/tests
+  - Push image to AWS ECR
+  - Deploy new version automatically to ECS or EC2.
+
+4. Auto Scaling and High Availability
+
+- Implement auto scaling based on CPU or request load.
+- Ensure the application runs across multiple availability zones.
+- Configure health checks and self-healing infrastructure.
+
+5. Storage
+
+- Use S3 for storing static assets, logs, or deployment artifacts.
+
+6. Monitoring and Observability
+
+- Use AWS CloudWatch for:
+  - Logs
+  - Metrics
+  - Dashboards
+- Create CloudWatch alarms for high CPU usage or service failure.
+
+7. Alerting
+
+- Use SNS to send email notifications when alarms trigger.
+
+8. Infrastructure as Code
+
+- Use Terraform to provision the infrastructure.
+
+9. Documentation
+
+- Provide an architecture diagram.
+- Document the setup in README.md.
+- Explain the CI/CD pipeline and monitoring strategy.
+
+Expected Deliverables:
+
+- Complete AWS architecture
+- GitHub repository with CI/CD workflow
+- Terraform infrastructure code
+- Monitoring dashboard
+- Automated deployment pipeline
+
+Goal:
+This project should resemble a real-world DevOps platform used in production environments and serve as a strong portfolio project demonstrating cloud and DevOps engineering capabilities.
+
+Please guide me step-by-step in designing and implementing this project.
